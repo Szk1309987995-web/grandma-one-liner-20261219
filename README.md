@@ -5,9 +5,9 @@ Entry for the make.fun competition "Grandma's Funniest One-Liner"
 
 ## The line
 
-> Grandma's love language is feeding you until you can't move, then asking why you're so skinny while sliding a third plate across the table.
+> Grandma fed me until I couldn't move, then asked why I'm so skinny while sliding over a third plate.
 
-(139 characters, one line.)
+(100 characters, one line.)
 
 ## How to run
 
